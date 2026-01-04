@@ -1,3 +1,4 @@
+package W4_InterFace;
 import java.util.*;
 interface MobileDevice{
     String makeCall();
@@ -19,7 +20,7 @@ class SmartPhone implements MobileDevice,Camera{
         return "Taking picture with " + model;
     }
 }
-public class Interface_2 {
+public class Interface_8 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         ArrayList<String> messages = new ArrayList<>();

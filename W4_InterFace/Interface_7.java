@@ -1,3 +1,4 @@
+package W4_InterFace;
 import java.util.*;
 interface IResearchScholar{
     public void teaches(String str);
@@ -21,7 +22,7 @@ class SeniorRS extends JuniorRS{
 
 }
 
-class Interface_1 extends SeniorRS{
+class Interface_7 extends SeniorRS{
     public static void main(String args[]){
         Scanner sc=new Scanner(System.in);
         String str1=sc.nextLine();

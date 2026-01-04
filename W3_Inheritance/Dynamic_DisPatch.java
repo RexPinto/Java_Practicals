@@ -1,3 +1,4 @@
+package W3_Inheritance;
 import java.util.Scanner;
 public class Dynamic_DisPatch {
     public static void main(String[] args){

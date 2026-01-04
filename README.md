@@ -16,7 +16,6 @@ Java_Practicals/
 ├── W7_Exception_Handling/
 ├── W8_Cloning/
 ├── W9_Threading/
-└── W10_Exam_Prep/
 ```
 
 ## Topics Covered
@@ -30,7 +29,6 @@ Java_Practicals/
 - **Week 7:** Exception Handling
 - **Week 8:** Cloning
 - **Week 9:** Threading & Concurrency
-- **Week 10:** Additional Practicals
 
 **Author:** ***Rex Pinto***
 **GitHub** : https://github.com/RexPinto
